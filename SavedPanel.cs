@@ -1,6 +1,6 @@
 using ChaosGate;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 // The saved areas list and one area's notes, beside the Chaos Gate.
 public sealed class SavedPanel

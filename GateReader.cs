@@ -1,7 +1,7 @@
 using System.Text;
 using ChaosGate;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 public sealed class GateView
 {

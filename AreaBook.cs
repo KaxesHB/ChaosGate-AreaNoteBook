@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 public sealed class Area
 {

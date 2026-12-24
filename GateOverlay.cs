@@ -1,7 +1,7 @@
 using System.Numerics;
 using ChaosGate;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 // Draws over the game's Chaos Gate screen, in the game's own 512 x 448 layout.
 public sealed class GateOverlay

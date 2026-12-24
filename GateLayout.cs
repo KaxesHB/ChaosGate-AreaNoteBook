@@ -1,6 +1,6 @@
 using System.Buffers.Binary;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 public sealed record GateRecord(int Part, uint Id);
 

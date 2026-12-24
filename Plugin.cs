@@ -2,7 +2,7 @@ using System.Numerics;
 using System.Text.Json;
 using ChaosGate;
 
-namespace ChaosGateNoteBook;
+namespace ChaosGateAreaNotebook;
 
 public sealed class Plugin : IChaosPlugin
 {
@@ -14,7 +14,7 @@ public sealed class Plugin : IChaosPlugin
     private const float SettingsX        = 60;
     private const float SettingsY        = 60;
     private const float TitleButtons     = 4; // room around the title, in button widths
-    private const string SettingsTitle   = "Chaos Gate Notebook Settings";
+    private const string SettingsTitle   = "Chaos Gate Area Notebook Settings";
 
     private readonly GateOverlay overlay = new();
     private PluginContext context        = null!;
@@ -61,7 +61,7 @@ public sealed class Plugin : IChaosPlugin
             Ui.SetNextWindowSizeConstraints(new Vector2(width, 0), new Vector2(float.MaxValue, float.MaxValue));
             Ui.SetNextWindowPos(new Vector2(SettingsX, SettingsY), Cond.FirstUseEver);
 
-            if (Ui.Begin($"{SettingsTitle}###chaos-gate-notebook-settings", ref settingsOpen, WindowFlags.AlwaysAutoResize | WindowFlags.NoCollapse))
+            if (Ui.Begin($"{SettingsTitle}###chaos-gate-area-notebook-settings", ref settingsOpen, WindowFlags.AlwaysAutoResize | WindowFlags.NoCollapse))
             {
                 DrawSettings();
             }
@@ -88,7 +88,7 @@ public sealed class Plugin : IChaosPlugin
             overlay.DrawGuide(view, saved.Target);
         }
 
-        if (overlay.BeginSide("###chaos-gate-notebook-saved"))
+        if (overlay.BeginSide("###chaos-gate-area-notebook-saved"))
         {
             saved.Draw(view);
             overlay.EndSide();
@@ -183,7 +183,7 @@ public sealed class Plugin : IChaosPlugin
         catch (Exception ex)
         {
             context.Log.Error(ex, "Could not save the areas");
-            context.Notify("Chaos Gate Notebook", "Could not save your areas. See the ChaosGate log.", NotifyKind.Error);
+            context.Notify("Chaos Gate Area Notebook", "Could not save your areas. See the ChaosGate log.", NotifyKind.Error);
         }
     }
 
