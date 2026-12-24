@@ -1,0 +1,11 @@
+{
+  "InternalName": "ChaosGateNoteBook",
+  "Name": "Chaos Gate Notebook",
+  "Author": "Kaxes",
+  "Version": "0.7.4",
+  "Description": "An extension to the Chaos Gate: save areas with notes, and see which words to choose.",
+  "Assembly": "ChaosGateNoteBook.dll",
+  "Tags": ["chaos gate", "areas", "qol"],
+  "ApiLevel": 17,
+  "Clients": ["v0.1.825a"]
+}
